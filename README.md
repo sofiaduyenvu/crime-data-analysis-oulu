@@ -3,7 +3,7 @@
 Course project, Data Analytics and Business Intelligence, University of Oulu (2025)
 
 ## Goal
-Analyse burglary and theft offences in Oulu (2010–2023) and assess the business opportunity for localized security services.
+Analyse burglary and theft offences in Oulu (2010–2023) and assess the business opportunity for localized security services
 
 ## Data
 Public crime statistics for Oulu from Statistics Finland (2010–2023)
